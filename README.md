@@ -41,7 +41,7 @@ The repository will contain the following testing documents:
 - Test Cases
 - Individual Bug Reports
 - Test Summary
-- Supporting Evidence (where available)
+- [Amazon Manual Testing Test Cases (Excel)](./Amazon%20manual%20testing%20Project.xlsx)
 
 ## Disclaimer
 This is an independent learning and practice project. It is not affiliated with, sponsored by, or endorsed by Amazon. The documented observations are from the testing exercise and may change as the website is updated.
